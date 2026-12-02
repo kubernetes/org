@@ -13,6 +13,7 @@ teams:
     description: Write access to the node-problem-detector repo. This group manages releases.
     members:
     - andyxning
+    - daveoy
     - dchen1107
     - hakman
     - Random-Liu

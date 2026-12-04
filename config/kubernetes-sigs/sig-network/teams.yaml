@@ -276,6 +276,13 @@ teams:
     - LiorLieberman
     - mikemorris
     privacy: closed
+  gateway-api-ai-leads:
+    description: Gateway API AI Leads
+    members:
+    - bexxmodd
+    - kflynn
+    - nirrozenbaum
+    privacy: closed
   kubernetes-network-drivers-admins:
     description: Admin access to the kubernetes-network-drivers repo
     members:

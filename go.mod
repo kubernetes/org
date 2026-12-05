@@ -9,7 +9,7 @@ require (
 	github.com/olekukonko/tablewriter v1.1.5
 	github.com/sirupsen/logrus v1.10.2
 	github.com/spf13/cobra v1.10.2
-	k8s.io/apimachinery v0.37.2
+	k8s.io/apimachinery v0.37.3
 	sigs.k8s.io/prow v0.0.0-20261028085336-c06373a3e2cd
 	sigs.k8s.io/yaml v1.6.0
 )

@@ -37,6 +37,26 @@ teams:
     privacy: closed
     repos:
       dra-example-driver: write
+  in-memory-node-liveness-detector-admins:
+    description: Admin access to in-memory-node-liveness-detector repo
+    members:
+    - dchen1107
+    - jpbetz
+    - mrunalp
+    - SergeyKanzhelev
+    privacy: closed
+    repos:
+      in-memory-node-liveness-detector: admin
+  in-memory-node-liveness-detector-maintainers:
+    description: Write access to in-memory-node-liveness-detector repo
+    members:
+    - dchen1107
+    - jpbetz
+    - mrunalp
+    - SergeyKanzhelev
+    privacy: closed
+    repos:
+      in-memory-node-liveness-detector: write
   node-feature-discovery-operator-admins:
     description: Admin access to node-feature-discovery-operator repo
     members:

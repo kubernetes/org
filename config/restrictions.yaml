@@ -326,6 +326,7 @@ restrictions:
     - "^node-readiness-controller"
     - "^dra-driver-google-tpu"
     - "^dra-driver-nvidia-gpu"
+    - "^in-memory-node-liveness-detector"
     - "^security-profiles-merger"
     - "^security-profiles-operator"
   - path: "kubernetes-sigs/sig-release/teams.yaml"

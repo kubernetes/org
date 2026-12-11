@@ -169,13 +169,11 @@ teams:
     description: Admin access to the kro repo
     members:
     - a-hilaly
-    - barney-s
-    - bridgetkromhout
-    - cheftako
+    - cheeseandcereal
     - jakobmoellerdev
     - jlbutler
     - justinsb
-    - matthchr
+    - Skarlso
     privacy: closed
     repos:
       kro: admin

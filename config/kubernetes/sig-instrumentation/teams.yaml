@@ -23,6 +23,7 @@ teams:
   sig-instrumentation-members:
     description: "SIG Instrumentation Members"
     members:
+    - bavarianbidi
     - bhope
     - brancz
     - CatherineF-dev

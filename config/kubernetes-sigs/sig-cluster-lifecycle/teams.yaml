@@ -431,6 +431,7 @@ teams:
     description: Admin access to the minikube-preloads repo
     members:
     - medyagh
+    - nirs
     - spowelljr
     privacy: closed
     repos:
@@ -439,6 +440,7 @@ teams:
     description: Write access to the minikube-preloads repo
     members:
     - medyagh
+    - nirs
     - spowelljr
     privacy: closed
     repos:

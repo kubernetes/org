@@ -60,6 +60,28 @@ teams:
         members:
           - BenTheElder
         privacy: closed
+      sig-k8s-infra-community-sres:
+        description: sig-k8s-infra community SREs
+        members:
+          - geewynn
+        privacy: closed
+      sig-k8s-infra-ibm-s390x-admins:
+        # From https://github.com/kubernetes/k8s.io/blob/main/kubernetes/ibm-s390x/OWNERS
+        description: sig-k8s-infra IBM s390x admins
+        members:
+          - mkumatag
+          - Prajyot-Parab
+          - Rajalakshmi-Girish
+          - sudharshanibm
+        privacy: closed
+      sig-k8s-infra-ibm-ppc64le-admins:
+        # From https://github.com/kubernetes/k8s.io/blob/main/kubernetes/ibm-ppc64le/OWNERS
+        description: sig-k8s-infra IBM ppc64le admins
+        members:
+          - mkumatag
+          - Prajyot-Parab
+          - Rajalakshmi-Girish
+        privacy: closed
       registry.k8s.io-admins:
         description: Admin access to kubernetes/registry.k8s.io
         members:

@@ -180,7 +180,7 @@ restrictions:
     - "^maintainer-tools"
     - "^verify-conformance"
     - "^ai-conformance"
-    - "^wg-device-management"
+    - "^device-management"
     - "^wg-serving"
   - path: "kubernetes/sig-auth/teams.yaml"
     allowedRepos:

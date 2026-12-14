@@ -91,24 +91,24 @@ teams:
     privacy: closed
     repos:
       ai-conformance: write
-  wg-device-management-admins:
-    description: Admin access to wg-device-management repo
+  device-management-admins:
+    description: Admin access to device-management repo
     members:
     - johnbelamaric
     - klueska
     - pohly
     privacy: closed
     repos:
-      wg-device-management: admin
-  wg-device-management-maintainers:
-    description: Write access to wg-device-management repo
+      device-management: admin
+  device-management-maintainers:
+    description: Write access to device-management repo
     members:
     - johnbelamaric
     - klueska
     - pohly
     privacy: closed
     repos:
-      wg-device-management: write
+      device-management: write
   wg-serving-admins:
     description: Admin access to the wg-serving repo
     members:

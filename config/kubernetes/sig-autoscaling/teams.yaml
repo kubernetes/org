@@ -4,6 +4,7 @@ teams:
     members:
     - adrianmoisey
     - bigdarkclown
+    - emilie358
     - jackfrancis
     - omerap12
     - towca
@@ -16,6 +17,7 @@ teams:
     members:
     - adrianmoisey
     - bigdarkclown
+    - emilie358
     - jackfrancis
     - omerap12
     - towca
@@ -28,6 +30,7 @@ teams:
     members:
     - adrianmoisey
     - bigdarkclown
+    - emilie358
     - feiskyer
     - jackfrancis
     - omerap12
@@ -40,6 +43,7 @@ teams:
     description: ""
     members:
     - adrianmoisey
+    - emilie358
     - jackfrancis
     - omerap12
     - towca
@@ -48,6 +52,7 @@ teams:
     description: ""
     members:
     - adrianmoisey
+    - emilie358
     - jackfrancis
     - omerap12
     - towca
@@ -56,6 +61,7 @@ teams:
     description: ""
     members:
     - adrianmoisey
+    - emilie358
     - jackfrancis
     - omerap12
     - towca
@@ -64,6 +70,7 @@ teams:
     description: ""
     members:
     - bigdarkclown
+    - emilie358
     - omerap12
     - towca
     - x13n
@@ -72,6 +79,7 @@ teams:
     description: ""
     members:
     - adrianmoisey
+    - emilie358
     - jackfrancis
     - omerap12
     - towca
@@ -80,6 +88,7 @@ teams:
     description: ""
     members:
     - adrianmoisey
+    - emilie358
     - jackfrancis
     - omerap12
     - towca
@@ -88,6 +97,7 @@ teams:
     description: ""
     members:
     - adrianmoisey
+    - emilie358
     - jackfrancis
     - omerap12
     - towca
@@ -96,6 +106,7 @@ teams:
     description: ""
     members:
     - adrianmoisey
+    - emilie358
     - jackfrancis
     - omerap12
     - towca
@@ -104,6 +115,7 @@ teams:
     description: Contributors who can use `/milestone` in the autoscaling repo
     members:
     - adrianmoisey
+    - emilie358
     - kwiesmueller
     - omerap12
     - voelzmo

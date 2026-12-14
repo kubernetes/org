@@ -4,6 +4,7 @@ teams:
     members:
     - adrianmoisey
     - BigDarkClown
+    - emilie358
     - jackfrancis
     - omerap12
     - towca
@@ -16,6 +17,7 @@ teams:
     members:
     - adrianmoisey
     - BigDarkClown
+    - emilie358
     - jackfrancis
     - omerap12
     - towca
@@ -29,6 +31,7 @@ teams:
     - adrianmoisey
     - bwagner5
     - ellistarn
+    - emilie358
     - jackfrancis
     - jonathan-innis
     - njtran
@@ -44,6 +47,7 @@ teams:
     - adrianmoisey
     - bwagner5
     - ellistarn
+    - emilie358
     - jackfrancis
     - jonathan-innis
     - njtran
@@ -56,6 +60,7 @@ teams:
   karpenter-reviewers:
     description: read access to the karpenter repo
     members:
+    - emilie358
     - engedaam
     - jackfrancis
     - tallaxes
@@ -99,6 +104,7 @@ teams:
     description: "leads of the SIG Autoscaling"
     members:
     - adrianmoisey
+    - emilie358
     - jackfrancis
     - omerap12
     - towca

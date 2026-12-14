@@ -4,8 +4,8 @@ teams:
     members:
     - adrianmoisey
     - bigdarkclown
+    - emilie358
     - jackfrancis
-    - jmdeal
     - omerap12
     - towca
     - x13n
@@ -17,8 +17,8 @@ teams:
     members:
     - adrianmoisey
     - bigdarkclown
+    - emilie358
     - jackfrancis
-    - jmdeal
     - omerap12
     - towca
     - x13n
@@ -30,9 +30,9 @@ teams:
     members:
     - adrianmoisey
     - bigdarkclown
+    - emilie358
     - feiskyer
     - jackfrancis
-    - jmdeal
     - omerap12
     - towca
     - x13n
@@ -43,8 +43,8 @@ teams:
     description: ""
     members:
     - adrianmoisey
+    - emilie358
     - jackfrancis
-    - jmdeal
     - omerap12
     - towca
     privacy: closed
@@ -52,8 +52,8 @@ teams:
     description: ""
     members:
     - adrianmoisey
+    - emilie358
     - jackfrancis
-    - jmdeal
     - omerap12
     - towca
     privacy: closed
@@ -61,8 +61,8 @@ teams:
     description: ""
     members:
     - adrianmoisey
+    - emilie358
     - jackfrancis
-    - jmdeal
     - omerap12
     - towca
     privacy: closed
@@ -70,7 +70,7 @@ teams:
     description: ""
     members:
     - bigdarkclown
-    - jmdeal
+    - emilie358
     - omerap12
     - towca
     - x13n
@@ -79,8 +79,8 @@ teams:
     description: ""
     members:
     - adrianmoisey
+    - emilie358
     - jackfrancis
-    - jmdeal
     - omerap12
     - towca
     privacy: closed
@@ -88,8 +88,8 @@ teams:
     description: ""
     members:
     - adrianmoisey
+    - emilie358
     - jackfrancis
-    - jmdeal
     - omerap12
     - towca
     privacy: closed
@@ -97,8 +97,8 @@ teams:
     description: ""
     members:
     - adrianmoisey
+    - emilie358
     - jackfrancis
-    - jmdeal
     - omerap12
     - towca
     privacy: closed
@@ -106,8 +106,8 @@ teams:
     description: ""
     members:
     - adrianmoisey
+    - emilie358
     - jackfrancis
-    - jmdeal
     - omerap12
     - towca
     privacy: closed
@@ -115,7 +115,7 @@ teams:
     description: Contributors who can use `/milestone` in the autoscaling repo
     members:
     - adrianmoisey
-    - jmdeal
+    - emilie358
     - kwiesmueller
     - omerap12
     - voelzmo

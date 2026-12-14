@@ -37,6 +37,7 @@ teams:
     - eddiezane # CLI
     - ehashman # Instrumentation
     - elmiko # Cloud Provider
+    - emilie358 # Autoscaling
     - enj # Auth
     - fabriziopandini # Cluster Lifecycle
     - feiskyer # Azure
@@ -54,7 +55,6 @@ teams:
     - jenshu # v1.38 Release Branch Management Shadow
     - jeremyrickard # Release
     - jimangel # Docs / Release Manager Associate / 1.32 Release Branch Manager
-    - jmdeal # Autoscaling
     - joaquimrocha # UI
     - joelspeed # Cloud Provider
     - johnbelamaric # Architecture

@@ -94,6 +94,28 @@ teams:
     privacy: closed
     repos:
       kueue: write
+  kueue-addons-admins:
+    description: Admin access to the kueue-addons repo
+    members:
+    - j-skiba
+    - mbobrovskyi
+    - mimowo
+    - sohankunkerkar
+    - tenzen-y
+    privacy: closed
+    repos:
+      kueue-addons: admin
+  kueue-addons-maintainers:
+    description: Write access to the kueue-addons repo
+    members:
+    - j-skiba
+    - mbobrovskyi
+    - mimowo
+    - sohankunkerkar
+    - tenzen-y
+    privacy: closed
+    repos:
+      kueue-addons: write
   kwok-admins:
     description: Admin access to the kwok repo
     members:

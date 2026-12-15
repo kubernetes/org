@@ -357,6 +357,7 @@ restrictions:
     - "^kube-scheduler-simulator"
     - "^kube-scheduler-wasm-extension"
     - "^kueue"
+    - "^kueue-addons"
     - "^kwok"
     - "^scheduler-library"
     - "^scheduler-plugins"

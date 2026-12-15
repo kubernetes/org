@@ -108,10 +108,8 @@ teams:
     maintainers:
     - cblecker
     members:
-    - alvaroaleman
-    - cjwagner
+    - BenTheElder
     - petr-muller
-    - stevekuznetsov
     privacy: closed
     repos:
       prow: admin
@@ -120,11 +118,9 @@ teams:
     maintainers:
     - cblecker
     members:
-    - alvaroaleman
-    - cjwagner
+    - BenTheElder
     - k8s-infra-ci-robot
     - petr-muller
-    - stevekuznetsov
     privacy: closed
     repos:
       prow: write

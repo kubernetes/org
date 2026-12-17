@@ -63,7 +63,6 @@ teams:
     - jsafrane # Storage
     - justaugustus # Release
     - justinsb # AWS / Cluster Lifecycle
-    - k8s-release-robot # Release
     - kahirokunn # UI / Multicluster
     - karimzakzouk # v1.38 Enhancements Shadow
     - katcosgrove # Subproject Lead
@@ -245,7 +244,6 @@ teams:
             - cpanato
             - jeremyrickard
             - justaugustus
-            - k8s-release-robot
             - puerco
             - saschagrunert
             - Verolop

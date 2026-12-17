@@ -1,6 +1,7 @@
 restrictions:
   - path: "kubernetes/org.yaml"
     allowedRepos:
+    - "^.project"
     - "^api"
     - "^apiextensions-api"
     - "^apiextensions-apiserver"

@@ -1813,6 +1813,7 @@ teams:
     repos:
       kubernetes-template-project: admin
       steering: admin
+      .project: admin
   ubuntu-image:
     description: ""
     members:

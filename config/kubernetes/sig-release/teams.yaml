@@ -64,7 +64,7 @@ teams:
     - justaugustus # Release
     - justinsb # AWS / Cluster Lifecycle
     - k8s-release-robot # Release
-    - kahirokunn # UI
+    - kahirokunn # UI / Multicluster
     - karimzakzouk # v1.38 Enhancements Shadow
     - katcosgrove # Subproject Lead
     - kei01234kei # v1.38 Release Signal Lead

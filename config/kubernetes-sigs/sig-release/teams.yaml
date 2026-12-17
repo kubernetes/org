@@ -5,6 +5,7 @@ teams:
     - cpanato # subproject owner
     - jeremyrickard # subproject owner
     - justaugustus # subproject owner
+    - katcosgrove # SIG Chair
     - puerco # subproject owner
     - saschagrunert # subproject owner
     privacy: closed
@@ -27,6 +28,7 @@ teams:
     - cpanato # subproject owner
     - jeremyrickard # subproject owner
     - justaugustus # subproject owner
+    - katcosgrove # SIG Chair
     - puerco # subproject owner
     - saschagrunert # subproject owner
     privacy: closed
@@ -49,6 +51,7 @@ teams:
     - cpanato # subproject owner
     - jeremyrickard # subproject owner
     - justaugustus # subproject owner
+    - katcosgrove # SIG Chair
     - puerco # subproject owner
     - saschagrunert # subproject owner
     privacy: closed
@@ -71,6 +74,7 @@ teams:
     - cpanato # subproject owner
     - jeremyrickard # subproject owner
     - justaugustus # subproject owner
+    - katcosgrove # SIG Chair
     - puerco # subproject owner
     - saschagrunert # subproject owner
     - Verolop # subproject owner
@@ -95,6 +99,7 @@ teams:
     - cpanato # subproject owner
     - jeremyrickard # subproject owner
     - justaugustus # subproject owner / maintainer
+    - katcosgrove # SIG Chair
     - listx # maintainer
     - puerco # subproject owner
     - saschagrunert # subproject owner
@@ -130,6 +135,7 @@ teams:
     - cpanato
     - jeremyrickard
     - justaugustus
+    - katcosgrove # SIG Chair
     - puerco
     - saschagrunert
     - Verolop
@@ -172,6 +178,7 @@ teams:
     - cpanato # subproject owner
     - jeremyrickard # subproject owner
     - justaugustus # subproject owner
+    - katcosgrove # SIG Chair
     - puerco # subproject owner
     - saschagrunert # subproject owner
     privacy: closed
@@ -194,6 +201,7 @@ teams:
     - cpanato # subproject owner
     - jeremyrickard # subproject owner
     - justaugustus # subproject owner
+    - katcosgrove # SIG Chair
     - puerco # subproject owner
     - saschagrunert # subproject owner
     privacy: closed
@@ -216,6 +224,7 @@ teams:
     - cpanato
     - jeremyrickard
     - justaugustus
+    - katcosgrove # SIG Chair
     - puerco
     - saschagrunert
     privacy: closed
@@ -227,6 +236,7 @@ teams:
     - cpanato # subproject owner
     - jeremyrickard # subproject owner
     - justaugustus # subproject owner
+    - katcosgrove # SIG Chair
     - puerco # subproject owner
     - saschagrunert # subproject owner
     privacy: closed
@@ -250,6 +260,7 @@ teams:
     - drewhagen
     - jeremyrickard
     - justaugustus
+    - katcosgrove # SIG Chair
     - knabben
     - puerco
     - saschagrunert
@@ -273,6 +284,7 @@ teams:
     - cpanato
     - jeremyrickard
     - justaugustus
+    - katcosgrove # SIG Chair
     - puerco
     - saschagrunert
     privacy: closed
@@ -295,6 +307,7 @@ teams:
     - cpanato
     - jeremyrickard
     - justaugustus
+    - katcosgrove # SIG Chair
     - puerco
     - saschagrunert
     privacy: closed
@@ -317,6 +330,7 @@ teams:
     - cpanato # subproject owner
     - jeremyrickard # subproject owner
     - justaugustus # subproject owner
+    - katcosgrove # SIG Chair
     - puerco # subproject owner
     - saschagrunert # subproject owner
     privacy: closed

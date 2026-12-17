@@ -137,6 +137,7 @@ teams:
     - dims
     - jeremyrickard
     - justaugustus
+    - katcosgrove
     - puerco
     - saschagrunert
     - sttts
@@ -168,6 +169,7 @@ teams:
     members:
     - cpanato
     - justaugustus
+    - katcosgrove
     - puerco
     - saschagrunert
     privacy: closed

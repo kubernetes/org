@@ -248,6 +248,7 @@ members:
 - christopherhein
 - chw120
 - chymy
+- ciarams87
 - cici37
 - CIPHERTron
 - cjcullen
@@ -1039,6 +1040,7 @@ members:
 - s-urbaniak
 - S0okJu
 - saad-ali
+- sAchin-680
 - SachinVarghese
 - saikat-royc
 - sairameshv
@@ -1811,9 +1813,9 @@ teams:
     - soltysh
     privacy: closed
     repos:
+      .project: admin
       kubernetes-template-project: admin
       steering: admin
-      .project: admin
   ubuntu-image:
     description: ""
     members:

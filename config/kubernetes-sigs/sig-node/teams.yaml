@@ -1,4 +1,20 @@
 teams:
+  accelerator-health-engine-admins:
+    description: Admin access to accelerator-health-engine repo
+    members:
+    - dchen1107
+    - SergeyKanzhelev
+    privacy: closed
+    repos:
+      accelerator-health-engine: admin
+  accelerator-health-engine-maintainers:
+    description: Write access to accelerator-health-engine repo
+    members:
+    - dchen1107
+    - SergeyKanzhelev
+    privacy: closed
+    repos:
+      accelerator-health-engine: write
   dra-driver-cpu-admins:
     description: Admin access to dra-driver-cpu repo
     members:

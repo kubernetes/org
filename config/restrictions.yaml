@@ -319,6 +319,7 @@ restrictions:
     - "^ai-gateway"
   - path: "kubernetes-sigs/sig-node/teams.yaml"
     allowedRepos:
+    - "^accelerator-health-engine"
     - "^dra-driver-cpu"
     - "^dra-example-driver"
     - "^kernel-module-management"

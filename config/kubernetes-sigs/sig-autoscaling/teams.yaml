@@ -29,15 +29,16 @@ teams:
     description: admin access to the karpenter repo
     members:
     - adrianmoisey
-    - bwagner5
+    - AndrewSirenko
+    - DerekFrank
     - ellistarn
     - emilie358
+    - engedaam
     - jackfrancis
-    - jonathan-innis
-    - njtran
+    - jigisha620
     - omerap12
+    - ryan-mist
     - towca
-    - tzneal
     privacy: closed
     repos:
       karpenter: admin
@@ -45,23 +46,22 @@ teams:
     description: write access to the karpenter repo
     members:
     - adrianmoisey
-    - bwagner5
+    - AndrewSirenko
+    - DerekFrank
     - ellistarn
     - emilie358
+    - engedaam
     - jackfrancis
-    - jonathan-innis
-    - njtran
+    - jigisha620
     - omerap12
+    - ryan-mist
     - towca
-    - tzneal
     privacy: closed
     repos:
       karpenter: write
   karpenter-reviewers:
     description: read access to the karpenter repo
     members:
-    - emilie358
-    - engedaam
     - jackfrancis
     - tallaxes
     privacy: closed

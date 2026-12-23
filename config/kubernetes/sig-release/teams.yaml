@@ -137,6 +137,7 @@ teams:
     - dims
     - jeremyrickard
     - justaugustus
+    - katcosgrove
     - puerco
     - saschagrunert
     - sttts
@@ -168,6 +169,7 @@ teams:
     members:
     - cpanato
     - justaugustus
+    - katcosgrove
     - puerco
     - saschagrunert
     privacy: closed
@@ -206,9 +208,8 @@ teams:
     - dims
     - jberkus
     - jeefy
-    - jeremyrickard # Technical Lead
     - justaugustus # Chair
-    - katcosgrove
+    - katcosgrove # Chair
     - liggitt
     - puerco # Technical Lead
     - saschagrunert # Chair
@@ -270,7 +271,7 @@ teams:
         - cpanato # subproject owner / Technical Lead
         - dhanishaphadate # v1.38 Enhancements Shadow
         - jenshu # v1.38 Release Branch Management Shadow
-        - jeremyrickard # subproject owner / Technical Lead
+        - jeremyrickard # subproject owner / Release Manager
         - jimangel # Release Manager
         - justaugustus # subproject owner / Chair
         - karimzakzouk # v1.38 Enhancements Shadow
@@ -362,8 +363,8 @@ teams:
         description: Admins for SIG Release repositories
         members:
         - cpanato # Technical Lead
-        - jeremyrickard # Chair
         - justaugustus # Chair
+        - katcosgrove # Chair
         - puerco # Technical Lead
         - saschagrunert # Chair
         - Verolop # Technical Lead
@@ -376,8 +377,8 @@ teams:
           Chairs, Technical Leads, and Program Managers for SIG Release
         members:
         - cpanato # Technical Lead
-        - jeremyrickard # Chair
         - justaugustus # Chair
+        - katcosgrove # Chair
         - puerco # Technical Lead
         - saschagrunert # Chair
         - Verolop # Technical Lead
@@ -387,8 +388,8 @@ teams:
           Grants access to maintain SIG Release project boards
         members:
         - cpanato # Technical Lead
-        - jeremyrickard # Chair
         - justaugustus # Chair
+        - katcosgrove # Chair
         - puerco # Technical Lead
         - saschagrunert # Chair
         - Verolop # Technical Lead

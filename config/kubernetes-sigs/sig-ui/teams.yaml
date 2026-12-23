@@ -2,6 +2,7 @@ teams:
   headlamp-admins:
     description: Admin access to the headlamp repo
     members:
+    - illume
     - joaquimrocha
     privacy: closed
     repos:
@@ -9,21 +10,21 @@ teams:
   headlamp-maintainers:
     description: Write access to the headlamp repo
     members:
+    - ashu8912
     - illume
     - joaquimrocha
+    - kahirokunn
+    - skoeva
     - sniok
+    - vyncent-t
+    - yolossn
     privacy: closed
     repos:
       headlamp: maintain
   headlamp-reviewers:
     description: Triage access to the headlamp repo
     members:
-    - ashu8912
     - gambtho
-    - knrt10
-    - skoeva
-    - vyncent-t
-    - yolossn
     privacy: closed
     repos:
       headlamp: write

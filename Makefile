@@ -80,5 +80,7 @@ $(MERGED_CONFIG): clean $(MERGE_CMD) $(CONFIG_FILES)
 		$(shell for o in $(ORGS); do echo "--org-part=$$o=config/$$o/org.yaml"; done) \
 		> $(MERGED_CONFIG)
 
+# Dependabot can't bump prow because it has no tags. To update it, run:
+#   go get sigs.k8s.io/prow@main && go mod tidy
 $(PERIBOLOS_CMD):
-	GOBIN=$(OUTPUT_BIN_DIR) go install sigs.k8s.io/prow/cmd/peribolos@main
+	GOBIN=$(OUTPUT_BIN_DIR) go install sigs.k8s.io/prow/cmd/peribolos@$$(go list -m -f '{{.Version}}' sigs.k8s.io/prow)

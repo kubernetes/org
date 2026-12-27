@@ -12,10 +12,10 @@ teams:
         members:
         - cailyn-codes
         - chen-keinan
-        - iancoldwater
+        - IanColdwater
         - knqyf263
         - mtardy
-        - pushkarj
+        - PushkarJ
         - tabbysable
         privacy: closed
         repos:
@@ -25,7 +25,7 @@ teams:
         members:
         - ericsmalling
         - mtardy
-        - pushkarj
+        - PushkarJ
         privacy: closed
         repos:
           cve-feed-osv: write

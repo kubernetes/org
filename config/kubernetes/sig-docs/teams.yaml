@@ -66,17 +66,17 @@ teams:
   sig-docs-fa-owners:
     description: Approvers for Persian content
     members:
-    - behiuu
+    - Behiuu
     - mamrezb
-    - moh0ps
+    - Moh0ps
     - xirehat
     privacy: closed
   sig-docs-fa-reviews:
     description: PR reviews for Persian content
     members:
-    - behiuu
+    - Behiuu
     - mamrezb
-    - moh0ps
+    - Moh0ps
     - xirehat
     privacy: closed
   sig-docs-fr-owners:

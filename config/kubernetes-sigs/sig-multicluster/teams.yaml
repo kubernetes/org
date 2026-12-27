@@ -2,7 +2,7 @@ teams:
   about-api-admins:
     description: admin access for the about-api repo
     members:
-    - jeremyot
+    - JeremyOT
     - lauralorenz
     - skitt
     privacy: closed
@@ -29,7 +29,7 @@ teams:
   sig-multicluster-site-admins:
     description: Admin access to the sig-multicluster-site repo
     members:
-    - jeremyot
+    - JeremyOT
     - lauralorenz
     - skitt
     privacy: closed
@@ -38,7 +38,7 @@ teams:
   sig-multicluster-site-maintainers:
     description: Write access to the sig-multicluster-site repo
     members:
-    - jeremyot
+    - JeremyOT
     - lauralorenz
     - skitt
     privacy: closed
@@ -47,7 +47,7 @@ teams:
   work-api-admins:
     description: Admin access for the work-api repo
     members:
-    - jeremyot
+    - JeremyOT
     - lauralorenz
     - qiujian16
     - RainbowMango
@@ -58,7 +58,7 @@ teams:
   multicluster-runtime-admins:
     description: Admin access for the multicluster-runtime repo
     members:
-    - jeremyot
+    - JeremyOT
     - lauralorenz
     - skitt
     - sttts
@@ -68,7 +68,7 @@ teams:
   multicluster-runtime-maintainers:
     description: Write access for the multicluster-runtime repo
     members:
-    - jeremyot
+    - JeremyOT
     - lauralorenz
     - skitt
     - sttts

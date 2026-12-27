@@ -85,11 +85,11 @@ func loadOrg(dir string) (*org.Config, error) {
 	return &cfg, nil
 }
 
-func testDuplicates(list sets.String) error {
+func testDuplicates(list []string) error {
 	found := sets.String{}
 	dups := sets.String{}
-	all := list.List()
-	for _, i := range all {
+	for _, i := range list {
+		i = github.NormLogin(i)
 		if found.Has(i) {
 			dups.Insert(i)
 		}
@@ -145,11 +145,11 @@ func testTeamMembers(teams map[string]org.Team, admins sets.String, orgMembers s
 		}
 
 		// check for duplicates
-		if err := testDuplicates(teamMaintainers); err != nil {
+		if err := testDuplicates(team.Maintainers); err != nil {
 			errs = append(errs, fmt.Errorf("The team %s in org %s has duplicate maintainers: %v", teamName, orgName, err))
 		}
-		if err := testDuplicates(teamMembers); err != nil {
-			errs = append(errs, fmt.Errorf("The team %s in org %s has duplicate members: %v", teamMembers, orgName, err))
+		if err := testDuplicates(team.Members); err != nil {
+			errs = append(errs, fmt.Errorf("The team %s in org %s has duplicate members: %v", teamName, orgName, err))
 		}
 
 		// check if all are org members
@@ -240,10 +240,10 @@ func testOrg(targetDir string, t *testing.T) {
 	if missing := approvers.Difference(allOrgMembers); len(missing) > 0 {
 		t.Errorf("The following approvers must be members: %s", strings.Join(missing.List(), ", "))
 	}
-	if err := testDuplicates(reviewers); err != nil {
+	if err := testDuplicates(own.Reviewers); err != nil {
 		t.Errorf("duplicate reviewers: %v", err)
 	}
-	if err := testDuplicates(approvers); err != nil {
+	if err := testDuplicates(own.Approvers); err != nil {
 		t.Errorf("duplicate approvers: %v", err)
 	}
 }
@@ -286,10 +286,10 @@ func TestAllOrgs(t *testing.T) {
 			t.Errorf("k8s-ci-robot must be an admin")
 		}
 
-		if err := testDuplicates(admins); err != nil {
+		if err := testDuplicates(org.Admins); err != nil {
 			t.Errorf("duplicate admins: %v", err)
 		}
-		if err := testDuplicates(allOrgMembers); err != nil {
+		if err := testDuplicates(org.Members); err != nil {
 			t.Errorf("duplicate members: %v", err)
 		}
 		if !isSorted(org.Admins) {

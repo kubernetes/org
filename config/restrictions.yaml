@@ -121,6 +121,7 @@ restrictions:
     allowedRepos:
     - "^test-infra"
     - "^publishing-bot"
+    - "^sig-testing$"
   - path: "kubernetes-sigs/org.yaml"
     allowedRepos:
     - "^application"
@@ -268,6 +269,12 @@ restrictions:
     - "^publishing-bot"
     - "^repo-infra"
     - "^enhancements"
+    - "^kubernetes$"
+    - "^release$"
+    - "^sig-release$"
+  - path: "kubernetes/sig-scalability/teams.yaml"
+    allowedRepos:
+    - "^perf-tests$"
   - path: "kubernetes-sigs/sig-instrumentation/teams.yaml"
     allowedRepos:
     - "^custom-metrics-apiserver"
@@ -363,6 +370,9 @@ restrictions:
     - "^kwok"
     - "^scheduler-library"
     - "^scheduler-plugins"
+  - path: "kubernetes-sigs/sig-security/teams.yaml"
+    allowedRepos:
+    - "^cve-feed-osv$"
   - path: "kubernetes-sigs/sig-storage/teams.yaml"
     allowedRepos:
     - "^container-object-storage-interface"

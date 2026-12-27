@@ -95,18 +95,13 @@ for member in "${members[@]}"; do
 
 
 
-  org_commit_msg="Remove $member from the "
-  if [[ "${#sorted_unique_orgs[@]}" -eq "1" ]]; then
-    org_commit_msg+="${sorted_unique_orgs[*]} org"
-  elif [[ "${#sorted_unique_orgs[@]}" -ge "1" ]]; then
-    printf -v joined '%s, ' "${sorted_unique_orgs[@]}"
-    org_commit_msg+="${joined%, } orgs"
-  fi
+  printf -v joined '%s, ' "${sorted_unique_orgs[@]}"
+  org_commit_msg="remove $member from ${joined%, }"
 
   cmd="git commit -m \"$org_commit_msg\""
   if [[ "${sorted_unique_teams[0]}" != "" ]]; then
     for team in "${sorted_unique_teams[@]}"; do
-      cmd+=" -m \"Remove $member from $team teams\""
+      cmd+=" -m \"remove $member from $team teams\""
     done
   fi
 

@@ -28,6 +28,7 @@ import (
 
 	"github.com/bmatcuk/doublestar"
 	"github.com/sirupsen/logrus"
+	"sigs.k8s.io/prow/pkg/config/org"
 	"sigs.k8s.io/yaml"
 )
 
@@ -139,17 +140,22 @@ func resolveRestriction(restrictions []Restriction, path string) error {
 		return fmt.Errorf("error in unmarshalling path %s: %v", path, err)
 	}
 	r := getRestrictionForPath(restrictions, path)
+	return checkTeams(orgCfg.Teams, r, path)
+}
 
-	var err2 error
-	for teamName, team := range orgCfg.Teams {
+// checkTeams returns an error for every repo that the teams, including nested
+// teams, reference but the restriction doesn't allow.
+func checkTeams(teams map[string]org.Team, r Restriction, path string) error {
+	var errs []error
+	for teamName, team := range teams {
 		for repo := range team.Repos {
 			if !matchesRegexList(repo, r.AllowedReposRe) {
-				err2 = errRestrictionViolation
-				err2 = fmt.Errorf("%w\n%q: cannot define repo %q for team %q", err2, path, repo, teamName)
+				errs = append(errs, fmt.Errorf("%w: %q: cannot define repo %q for team %q", errRestrictionViolation, path, repo, teamName))
 			}
 		}
+		errs = append(errs, checkTeams(team.Children, r, path))
 	}
-	return err2
+	return errors.Join(errs...)
 }
 
 func getRestrictionForPath(restrictions []Restriction, path string) Restriction {

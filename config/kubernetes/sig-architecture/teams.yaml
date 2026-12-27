@@ -95,9 +95,9 @@ teams:
         description: Production Readiness Reviewers
         members:
         - ameukam            # shadow
-        - champbreed         # shadow
+        - Champbreed         # shadow
         - deads2k            # approver
-        - jefftree           # shadow
+        - Jefftree           # shadow
         - johnbelamaric      # approver
         - jpbetz             # approver
         - jyotimahapatra     # shadow

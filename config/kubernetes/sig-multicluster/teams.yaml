@@ -46,7 +46,7 @@ teams:
   sig-multicluster-leads:
     description: ""
     members:
-    - jeremyot
+    - JeremyOT
     - kahirokunn
     - lauralorenz
     - skitt

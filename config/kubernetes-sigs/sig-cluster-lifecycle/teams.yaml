@@ -256,7 +256,7 @@ teams:
   cluster-api-provider-openstack-admins:
     description: admin access to cluster-api-provider-openstack
     members:
-    - emilienm
+    - EmilienM
     - lentzi90
     - mandre
     - stephenfin
@@ -266,7 +266,7 @@ teams:
   cluster-api-provider-openstack-maintainers:
     description: write access to cluster-api-provider-openstack
     members:
-    - emilienm
+    - EmilienM
     - lentzi90
     - mandre
     - stephenfin

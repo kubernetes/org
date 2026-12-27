@@ -290,7 +290,7 @@ teams:
     description: Write access to the kubernetes-network-drivers repo
     members:
     - aojea
-    - bentheelder
+    - BenTheElder
     - danwinship
     - thockin
     privacy: closed
@@ -300,7 +300,7 @@ teams:
     description: Admin access to the kindnet repo
     members:
     - aojea
-    - bentheelder
+    - BenTheElder
     - danwinship
     - thockin
     privacy: closed
@@ -310,7 +310,7 @@ teams:
     description: Write access to the kindnet repo
     members:
     - aojea
-    - bentheelder
+    - BenTheElder
     - danwinship
     - thockin
     privacy: closed
@@ -479,7 +479,7 @@ teams:
     - kfswain
     - nirrozenbaum
     - shaneutt
-    - xunzhuo
+    - Xunzhuo
     privacy: closed
     previously:
     - wg-ai-gateway-admins
@@ -493,7 +493,7 @@ teams:
     - kfswain
     - nirrozenbaum
     - shaneutt
-    - xunzhuo
+    - Xunzhuo
     privacy: closed
     previously:
     - wg-ai-gateway-maintainers

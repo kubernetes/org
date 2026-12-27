@@ -3,7 +3,7 @@ teams:
     description: Admin access to the autoscaler repo
     members:
     - adrianmoisey
-    - bigdarkclown
+    - BigDarkClown
     - emilie358
     - jackfrancis
     - omerap12
@@ -16,7 +16,7 @@ teams:
     description: "Maintainers of sub-projects in the autoscaler repo"
     members:
     - adrianmoisey
-    - bigdarkclown
+    - BigDarkClown
     - emilie358
     - jackfrancis
     - omerap12
@@ -29,7 +29,7 @@ teams:
     description: "Reviewers of PRs in the autoscaler repo"
     members:
     - adrianmoisey
-    - bigdarkclown
+    - BigDarkClown
     - emilie358
     - feiskyer
     - jackfrancis
@@ -69,7 +69,7 @@ teams:
   sig-autoscaling-misc:
     description: ""
     members:
-    - bigdarkclown
+    - BigDarkClown
     - emilie358
     - omerap12
     - towca

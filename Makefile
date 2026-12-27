@@ -51,7 +51,7 @@ peribolos: $(PERIBOLOS_CMD)
 
 .PHONY: test
 test: config
-	MERGED_CONFIG=$(MERGED_CONFIG) go test ./...
+	MERGED_CONFIG=$(MERGED_CONFIG) go test -count=1 ./...
 
 .PHONY: verify
 verify:

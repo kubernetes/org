@@ -81,4 +81,7 @@ $(MERGED_CONFIG): clean $(MERGE_CMD) $(CONFIG_FILES)
 		> $(MERGED_CONFIG)
 
 $(PERIBOLOS_CMD):
-	GOBIN=$(OUTPUT_BIN_DIR) go install sigs.k8s.io/prow/cmd/peribolos@main
+	@set -euo pipefail; \
+	ver="$$(go list -m -f '{{.Version}}' sigs.k8s.io/prow)"; \
+	echo "Installing sigs.k8s.io/prow/cmd/peribolos@$$ver"; \
+	GOBIN=$(OUTPUT_BIN_DIR) go install "sigs.k8s.io/prow/cmd/peribolos@$$ver"

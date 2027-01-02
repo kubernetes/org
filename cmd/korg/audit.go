@@ -262,11 +262,11 @@ func usernameNotInContributors(contribs map[string]Contribution, username string
 }
 
 func usernameBelowActivityThreshold(contribs map[string]Contribution, username string, activityThreshold int) bool {
-	if !usernameNotInContributors(contribs, username) {
+	if usernameNotInContributors(contribs, username) {
 		return false
 	}
 
-	if contribs[strings.ToLower(username)].ContribCount <= activityThreshold {
+	if contribs[username].ContribCount <= activityThreshold {
 		return true
 	}
 
